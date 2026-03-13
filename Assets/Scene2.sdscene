@@ -1,0 +1,76 @@
+!SceneAsset
+Id: 86221555-938a-4355-a997-abe5a1dcb982
+SerializedVersion: {Stride: 3.1.0.1}
+Tags: []
+ChildrenIds: []
+Offset: {X: 0.0, Y: 13.986667, Z: 0.0}
+Hierarchy:
+    RootParts:
+        - ref!! 311db0b1-1e40-4c04-8690-77f97ce5e462
+        - ref!! 8decc2ee-b7c0-4bc6-9759-7b1ce1193e25
+        - ref!! 1f34b17f-eccd-4b1f-a264-369c90daddf2
+        - ref!! 8b56642a-7984-4dd8-a075-05404d67268e
+    Parts:
+        -   Entity:
+                Id: 1f34b17f-eccd-4b1f-a264-369c90daddf2
+                Name: Box1x1x1
+                Components:
+                    78a2bce293d21920aee392fd1c2bc093: !TransformComponent
+                        Id: ff8b54e6-4f76-4ce5-ade5-8ebcd1d928f8
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    be68340268a8b62db078ae340fe91b34: !ModelComponent
+                        Id: 305de1bc-2707-4a70-b3ef-49a546b9a3f8
+                        Model: 062cb574-0d97-4e01-86e9-95030aee18e8:Models/Box1x1x1
+                        Materials: {}
+        -   Entity:
+                Id: 311db0b1-1e40-4c04-8690-77f97ce5e462
+                Name: GridBase10x10
+                Components:
+                    9485c309be3f4c13ccf8d8a35600855d: !TransformComponent
+                        Id: 8d4debd0-095e-4fba-b636-1eb7b82e284b
+                        Position: {X: 0.9710727, Y: 0.0, Z: -4.172621}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    e86463be5a503014a955cb761c781f52: !ModelComponent
+                        Id: cf6a0977-3ba2-44e2-b120-8eefa7d7f200
+                        Model: b45ed437-fe67-422a-9e9a-6afd4b3f7a1d:Models/GridBase10x10
+                        Materials: {}
+        -   Entity:
+                Id: 8b56642a-7984-4dd8-a075-05404d67268e
+                Name: Directional light
+                Components:
+                    841206620d6e394c97b421f4145856dc: !TransformComponent
+                        Id: 5db04501-5020-4c50-9296-e35427182c02
+                        Position: {X: 0.0, Y: 5.571314, Z: 0.0}
+                        Rotation: {X: -0.57357645, Y: 0.0, Z: 0.0, W: 0.81915206}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    9d3edff378160f1c0ef5d9930a6945ee: !LightComponent
+                        Id: e8a08e16-f014-425b-911d-e61c8c966408
+                        Type: !LightDirectional
+                            Color: !ColorRgbProvider
+                                Value: {R: 1.0, G: 1.0, B: 1.0}
+                            Shadow:
+                                Size: Large
+                                DepthRange: {}
+                                PartitionMode: !LightDirectionalShadowMap.PartitionLogarithmic {}
+                                ComputeTransmittance: false
+                                BiasParameters: {}
+        -   Entity:
+                Id: 8decc2ee-b7c0-4bc6-9759-7b1ce1193e25
+                Name: Wall0x2x2
+                Components:
+                    a9620c35012852fbc1cf010ec7afb424: !TransformComponent
+                        Id: 9743e41b-ab99-4b81-b2cb-c9bf33122e44
+                        Position: {X: 1.011806, Y: 2.3667996, Z: 0.80061865}
+                        Rotation: {X: 0.0, Y: -0.7100818, Z: 0.0, W: 0.70411915}
+                        Scale: {X: 1.0, Y: 2.4570317, Z: 4.9777575}
+                        Children: {}
+                    386926998db4adf58993e0b836731b99: !ModelComponent
+                        Id: 6b9b465c-45e1-4092-9451-509e05027b0d
+                        Model: 9876e725-19b6-4c33-86b5-f4dde1f24937:Models/Wall0x2x2
+                        Materials: {}

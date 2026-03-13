@@ -43,7 +43,7 @@ namespace OpenHorror.Core
 
         public string Translate(string key)
         {
-            if (texts.ContainsKey(key) && languageFileFound)
+            if (texts != null && texts.ContainsKey(key) && languageFileFound)
                 return texts[key];
             return key;
         }
